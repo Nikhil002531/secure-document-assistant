@@ -1,0 +1,48 @@
+
+.upload-form {
+  width: 400px;
+  margin: 80px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+.upload-form h2 {
+  margin-bottom: 16px;
+  font-size: 20px;
+}
+
+.upload-form input[type="file"] {
+  display: block;
+  margin-bottom: 12px;
+}
+
+.upload-form button {
+  padding: 8px 16px;
+  font-size: 14px;
+  background-color: #005ce6;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.upload-form button:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}
+
+.upload-form .message {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #444;
+}
+
+.upload-form .doc-id {
+  margin-top: 8px;
+  font-size: 13px;
+  color: green;
+}

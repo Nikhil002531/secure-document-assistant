@@ -1,0 +1,35 @@
+
+.superadmin-container {
+  padding: 40px;
+  background: #1e1e1e;
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #ff0066;
+}
+
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #2a2a2a;
+}
+
+.user-table th,
+.user-table td {
+  padding: 12px 20px;
+  text-align: left;
+  border-bottom: 1px solid #444;
+}
+
+.user-table th {
+  background-color: #ff0066;
+  color: white;
+}
+
+.user-table tr:hover {
+  background-color: #333;
+}
